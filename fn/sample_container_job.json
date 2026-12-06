@@ -1,0 +1,10 @@
+{
+  "_comment": "SIMULATED sample job config, hand-written to demo the auditor. Not an exported OCI object.",
+  "shape": {"ocpus": 1, "memory_gb": 4},
+  "container": {
+    "image_url": "bom.ocir.io/example-namespace/jobs/report-generator:1.0.0",
+    "restart_policy": "NEVER",
+    "environment_variables": {"OUTPUT_FORMAT": "parquet", "LOG_LEVEL": "info"}
+  },
+  "logging": {"log_group": "ci-jobs-log-group", "log_type": "CUSTOM"}
+}
